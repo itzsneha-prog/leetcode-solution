@@ -228,6 +228,7 @@
 | [1688-count-of-matches-in-tournament](https://github.com/itzsneha-prog/leetcode-solution/tree/master/1688-count-of-matches-in-tournament) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/itzsneha-prog/leetcode-solution/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2413-smallest-even-multiple](https://github.com/itzsneha-prog/leetcode-solution/tree/master/2413-smallest-even-multiple) |
+| [2485-find-the-pivot-integer](https://github.com/itzsneha-prog/leetcode-solution/tree/master/2485-find-the-pivot-integer) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/itzsneha-prog/leetcode-solution/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/itzsneha-prog/leetcode-solution/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2652-sum-multiples](https://github.com/itzsneha-prog/leetcode-solution/tree/master/2652-sum-multiples) |
@@ -627,6 +628,7 @@
 | [0238-product-of-array-except-self](https://github.com/itzsneha-prog/leetcode-solution/tree/master/0238-product-of-array-except-self) |
 | [1480-running-sum-of-1d-array](https://github.com/itzsneha-prog/leetcode-solution/tree/master/1480-running-sum-of-1d-array) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/itzsneha-prog/leetcode-solution/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [2485-find-the-pivot-integer](https://github.com/itzsneha-prog/leetcode-solution/tree/master/2485-find-the-pivot-integer) |
 ## Geometry
 |  |
 | ------- |
