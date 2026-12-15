@@ -246,6 +246,7 @@
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/itzsneha-prog/leetcode-solution/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/itzsneha-prog/leetcode-solution/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3895-count-digit-appearances](https://github.com/itzsneha-prog/leetcode-solution/tree/master/3895-count-digit-appearances) |
+| [3959-check-good-integer](https://github.com/itzsneha-prog/leetcode-solution/tree/master/3959-check-good-integer) |
 ## Matrix
 |  |
 | ------- |
@@ -396,6 +397,7 @@
 | [3360-stone-removal-game](https://github.com/itzsneha-prog/leetcode-solution/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/itzsneha-prog/leetcode-solution/tree/master/3498-reverse-degree-of-a-string) |
 | [3925-concatenate-array-with-reverse](https://github.com/itzsneha-prog/leetcode-solution/tree/master/3925-concatenate-array-with-reverse) |
+| [3959-check-good-integer](https://github.com/itzsneha-prog/leetcode-solution/tree/master/3959-check-good-integer) |
 ## Bit Manipulation
 |  |
 | ------- |
